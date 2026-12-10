@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "versionCode": 10203,
+  "version": "1.2.4",
+  "versionCode": 10204,
   "force": true,
-  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.3/rboard-v1.2.3.apk",
-  "notes": "rboard v1.2.3 — Seamless Download -> Update Now direct APK installer & remembers already-downloaded APK on reopen."
+  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.4/rboard-v1.2.4.apk",
+  "notes": "rboard v1.2.4 — Recent Screenshot auto-popup in clipboard, fixed white MoreKeys popup, solid icons, removed spacebar arrows, and crisp Montserrat Regular font."
 }
