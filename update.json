@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 10201,
+  "version": "1.2.2",
+  "versionCode": 10202,
   "force": true,
-  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.1/rboard-v1.2.1.apk",
-  "notes": "rboard v1.2.1 — Montserrat font, Full Purple Dark UI & Board, Sylheti & Chittagong layouts, Dark Without Box theme, Setup Screen, and Auto GitHub Updates."
+  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.2/rboard-v1.2.2.apk",
+  "notes": "rboard v1.2.2 — Dynamic layouts synced with keyboard, Arabic hidden, working Try Typing box, About/Dev removed, and rboard version toast fixed."
 }
