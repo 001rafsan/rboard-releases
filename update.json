@@ -1,9 +1,9 @@
 {
-  "version": "1.2.4.1",
-  "versionCode": 10205,
+  "version": "1.2.5",
+  "versionCode": 10206,
   "force": true,
-  "openGithub": false,
-  "releaseUrl": "https://github.com/001rafsan/rboard-releases/releases/tag/v1.2.4.1",
-  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.4.1/rboard-v1.2.4.1.apk",
-  "notes": "rboard v1.2.4.1 — Palette 52336 purple theme, Pic 3 RetroBlocks default, 8 custom Regular themes (Yellow, Red, Blue, Dark Green, WearComet Orange Fruit, Orange, Pink, Black-Red), Transparent Borderless theme, and 3x Clipboard Paste popup."
+  "openGithub": true,
+  "releaseUrl": "https://github.com/001rafsan/rboard-releases/releases/tag/v1.2.5",
+  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.5/rboard-v1.2.5.apk",
+  "notes": "rboard v1.2.5 (Major Update) — Special tab removed, clean RetroBlocks spacebar with shuffled colors, borderless Glass Blur theme, and 2x Clipboard Paste Popup for text & screenshots."
 }
