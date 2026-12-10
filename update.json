@@ -1,7 +1,9 @@
 {
-  "version": "1.2.4",
-  "versionCode": 10204,
+  "version": "1.2.4.1",
+  "versionCode": 10205,
   "force": true,
-  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.4/rboard-v1.2.4.apk",
-  "notes": "rboard v1.2.4 — Recent Screenshot auto-popup in clipboard, fixed white MoreKeys popup, solid icons, removed spacebar arrows, and crisp Montserrat Regular font."
+  "openGithub": false,
+  "releaseUrl": "https://github.com/001rafsan/rboard-releases/releases/tag/v1.2.4.1",
+  "apkUrl": "https://github.com/001rafsan/rboard-releases/releases/download/v1.2.4.1/rboard-v1.2.4.1.apk",
+  "notes": "rboard v1.2.4.1 — Palette 52336 purple theme, Pic 3 RetroBlocks default, 8 custom Regular themes (Yellow, Red, Blue, Dark Green, WearComet Orange Fruit, Orange, Pink, Black-Red), Transparent Borderless theme, and 3x Clipboard Paste popup."
 }
